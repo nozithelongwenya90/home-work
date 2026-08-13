@@ -1,0 +1,11 @@
+student = {
+    "name ":"nozie",
+    "age:"20,
+    "mark"85
+}
+student["marks"]=90
+student["grade"]"A"
+
+print("student profile:")
+for key,value in student .iterms():
+print(key,":," value)
